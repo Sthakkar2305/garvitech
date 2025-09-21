@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Garvitech Design System - Professional IT Company Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    /* Primary Brand Colors */
+    --background: 0 0% 100%;
+    --foreground: 225 15% 15%;
+    
+    /* Professional Blue Palette */
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-dark: 220 70% 45%;
+    --primary-light: 220 95% 65%;
+    
+    /* Gradient Definitions */
+    --gradient-primary: linear-gradient(135deg, hsl(220, 90%, 56%), hsl(250, 85%, 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220, 70%, 45%), hsl(220, 90%, 56%));
+    --gradient-hero: linear-gradient(135deg, hsl(220, 95%, 15%) 0%, hsl(220, 70%, 25%) 50%, hsl(250, 60%, 35%) 100%);
+    
+    /* Neutral Palette */
+    --secondary: 220 15% 96%;
+    --secondary-foreground: 220 20% 25%;
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 10% 45%;
+    
+    /* Accent & Interactive */
+    --accent: 250 85% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 250 75% 55%;
+    
+    /* Status Colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 225 15% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 15% 15%;
+    
+    /* Borders & Inputs */
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 90% 56%;
+    
+    /* Layout */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode Theme */
+    --background: 220 95% 8%;
+    --foreground: 220 15% 90%;
+    
+    /* Professional Blue Palette - Dark */
+    --primary: 220 90% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-dark: 220 70% 50%;
+    --primary-light: 220 95% 70%;
+    
+    /* Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220, 90%, 60%), hsl(250, 85%, 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220, 70%, 50%), hsl(220, 90%, 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(220, 95%, 8%) 0%, hsl(220, 70%, 15%) 50%, hsl(250, 60%, 25%) 100%);
+    
+    /* Dark Neutrals */
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 220 15% 85%;
+    --muted: 220 15% 12%;
+    --muted-foreground: 220 10% 55%;
+    
+    /* Dark Accent */
+    --accent: 250 85% 65%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 250 75% 60%;
+    
+    /* Dark Surface */
+    --card: 220 20% 10%;
+    --card-foreground: 220 15% 90%;
+    --popover: 220 20% 10%;
+    --popover-foreground: 220 15% 90%;
+    
+    /* Dark Borders */
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 220 90% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Gradient Utilities */
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .bg-gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  /* Glass Morphism Effect */
+  .glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .dark .glass {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Animation Classes */
+  .animate-fade-up {
+    animation: fade-up 0.6s ease-out forwards;
+  }
+  
+  .animate-slide-in-left {
+    animation: slide-in-left 0.8s ease-out forwards;
+  }
+  
+  .animate-bounce-slow {
+    animation: bounce 3s infinite;
+  }
+}
